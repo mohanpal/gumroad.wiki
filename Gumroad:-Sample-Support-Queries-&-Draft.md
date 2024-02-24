@@ -28,7 +28,7 @@ Gumroad is a platform designed to empower creators to sell digital products dire
 * Build an email list and connect with your fans.
 
 ## What’s new in Gumroad:
-•	Collaborator: Now you can add someone as a collaborator. 
+•	Collaborator: Now you can add someone as a collaborator and can set the %cut.
 
 ## Flexile
 Flexile is a platform designed to help businesses manage their cap table and equity. With Flexile, you can:
