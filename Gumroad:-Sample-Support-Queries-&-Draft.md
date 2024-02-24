@@ -32,17 +32,17 @@ Gumroad is a platform designed to empower creators to sell digital products dire
 
 ## Flexile
 Flexile is a platform designed to help businesses manage their cap table and equity. With Flexile, you can:
-•	Track your ownership structure and dilution.
-•	Grant options and stock to employees and contractors
-•	Manage your fundraising rounds.
-•	Comply with legal and regulatory requirements
+* Track your ownership structure and dilution.
+* Grant options and stock to employees and contractors
+* Manage your fundraising rounds.
+* Comply with legal and regulatory requirements
 
 ## Helper
 Helper is a new customer support tool that uses AI to automate tasks and improve response times. With Helper, you can:
-•	Create chatbots to answer common customer questions
-•	Route tickets to the appropriate team member
-•	Track the performance of your customer support team
-•	Improve customer satisfaction
+* Create chatbots to answer common customer questions
+* Route tickets to the appropriate team member
+* Track the performance of your customer support team
+* Improve customer satisfaction
 
 ## Common FAQ’S:
 
@@ -60,13 +60,13 @@ Difference is in information that's displayed to your customers. To change your 
 
 ## Getting Started
 
-•	Gumroad: Visit https://gumroad.com/ to learn more and sign up for a free account.
-•	Flexile: Visit https://flexile.com/ to learn more and sign up for a free account.
-•	Helper: Helper is currently in development, but you can sign up for the waitlist.
+* Gumroad: Visit https://gumroad.com/ to learn more and sign up for a free account.
+* Flexile: Visit https://flexile.com/ to learn more and sign up for a free account.
+* Helper: Helper is currently in development, but you can sign up for the waitlist.
 
 ## Additional Resources
-•	Gumroad Help Center: https://help.gumroad.com/
-•	Flexile Help Center: [coming soon]
-•	Helper Help Center: [coming soon]
+* Gumroad Help Center: https://help.gumroad.com/
+* Flexile Help Center: [coming soon]
+* Helper Help Center: [coming soon]
 
 We hope this article provides a helpful introduction to Gumroad, Flexile, and Helper. If you have any further questions, please don't hesitate to contact our support team.
