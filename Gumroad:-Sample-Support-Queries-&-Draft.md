@@ -1,11 +1,16 @@
 
 # **3 sample support queries and their answers**
 
-1.	## How can I add someone as a co-creator?**
-Login to your Gumroad account. Click on Products on left side of your dashboard and the click on collaborator tab. Add collaborator by clicking on ‘Add Collaborator’ Button. You can also choose to show collaborator as a co-creator on product page by clicking on show as co-creator. Finally, choose the cut % which you want to share with the collaborator. **
+1.	## How can I add someone as a co-creator?
+
+Login to your Gumroad account. Click on Products on left side of your dashboard and the click on collaborator tab. Add collaborator by clicking on ‘Add Collaborator’ Button. You can also choose to show collaborator as a co-creator on product page by clicking on show as co-creator. Finally, choose the cut % which you want to share with the collaborator. 
+
 2.	## How can I send invoice in flexile?**
+
 Sending an invoice in flexile is straightforward. First, you'll need to navigate to the invoices page on your dashboard. Once you're there, click on the "new invoice" button. This will allow you to fill in all necessary details for your invoice, such as services provided, the amount due, and the client's information.**
+
 3.	## Where can I update equity payout settings?**
+
 Please log in to flexile and navigate to settings page. There you'll find payout method section where you can adjust your settings. Please remember that minimum dividend amount needs to be set to the amount after withheld taxes, which can be up to 30% based on your country.
 
 # **A draft Help Center article**
