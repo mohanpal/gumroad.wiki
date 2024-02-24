@@ -22,13 +22,10 @@ This article provides a brief overview of Gumroad, Flexile, and Helper, three pr
 ## Gumroad
 Gumroad is a platform designed to empower creators to sell digital products directly to their audience. With Gumroad, you can:
 
-•	Sell ebooks, music, videos, courses, and more
-
-•	Set your own prices and offer discounts.
-
-•	Track your sales and customer data.
-
-•	Build an email list and connect with your fans.
+*Sell ebooks, music, videos, courses, and more
+*Set your own prices and offer discounts.
+*Track your sales and customer data.
+*Build an email list and connect with your fans.
 
 ## What’s new in Gumroad:
 •	Collaborator: Now you can add someone as a collaborator. 
