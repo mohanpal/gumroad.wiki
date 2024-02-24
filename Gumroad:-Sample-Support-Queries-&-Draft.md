@@ -21,9 +21,13 @@ This article provides a brief overview of Gumroad, Flexile, and Helper, three pr
 
 ## Gumroad
 Gumroad is a platform designed to empower creators to sell digital products directly to their audience. With Gumroad, you can:
+
 •	Sell ebooks, music, videos, courses, and more
+
 •	Set your own prices and offer discounts.
+
 •	Track your sales and customer data.
+
 •	Build an email list and connect with your fans.
 
 ## What’s new in Gumroad:
@@ -53,7 +57,7 @@ It sounds like you might have created a new flexi account as a company. Instead 
 
 You need to login into helper.ai dashboard. Go to settings and click to add category under manage categories option. There you can add new category based on your business requirements. 
 
-3.	## What's the difference b/w business and individual account?
+3.	## What's the difference between business and individual account?
 
 Difference is in information that's displayed to your customers. To change your account type, you can go to settings and update the 'Account type' section. if you're changing to a business account, you'll need to provide your business name and taxID.
 
